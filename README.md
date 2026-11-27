@@ -1,7 +1,14 @@
- <!-- =============== GREGORY STEVE | PROFILE README =============== -->
+<!-- =============== GREGORY STEVE | PROFILE README =============== -->
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=260&text=GREGORY%20STEVE&fontSize=68&fontColor=FFD700&animation=twinkling&color=0:080B16,45:14213D,100:00BFA6&fontAlignY=38" width="100%" alt="Gregory Steve" />
+</p>
+
+<!-- GitHub profile picture (circular) -->
+<p align="center">
+  <a href="https://github.com/gregory656">
+    <img src="https://images.weserv.nl/?url=github.com/gregory656.png&w=220&h=220&fit=cover&mask=circle" width="170" alt="Gregory Steve GitHub profile picture" />
+  </a>
 </p>
 
 <h3 align="center">SOFTWARE ENGINEERING · SYSTEMS · ENTREPRENEURSHIP</h3>
@@ -177,6 +184,32 @@ I bring together software engineering, computer science, connected systems, and 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=gregory656&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" width="48%" alt="GitHub statistics" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=gregory656&theme=tokyonight&hide_border=true" width="48%" alt="GitHub contribution streak" />
+</p>
+
+### 💜 Favourite Programming Languages
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gregory656&layout=compact&custom_title=Favourite%20Programming%20Languages&theme=tokyonight&hide_border=true&langs_count=8" width="60%" alt="Favourite Programming Languages" />
+</p>
+
+### 🏆 GitHub Achievements
+
+<p align="center">
+  <a href="https://github.com/gregory656?tab=achievements">
+    <img src="https://github-profile-trophy.vercel.app/?username=gregory656&theme=onedark&no-frame=true&no-bg=true&margin-w=12&margin-h=12&column=7&row=1" alt="GitHub trophies and achievements" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/gregory656?tab=achievements">
+    <img src="https://img.shields.io/badge/VIEW-ALL%20GITHUB%20ACHIEVEMENTS-FFD700?style=for-the-badge&logo=github&logoColor=black" alt="View all GitHub achievements" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/3e490630-c70c-463f-a31c-8b5def01d404" width="110" alt="Pull Shark" />
+  <img src="https://github.com/user-attachments/assets/fdb8cf1e-346c-4765-b273-d29502910e39" width="110" alt="Quickdraw" />
+  <img src="https://github.com/user-attachments/assets/d897aa6a-6422-4761-ac77-42ad918cd419" width="110" alt="YOLO" />
 </p>
 
 ### 🐍 Contribution Journey
