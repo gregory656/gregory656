@@ -99,21 +99,44 @@ SIVIQ aims to bring these experiences together.
 
 **The engineering behind it:**
 
-SIVIQ is built around a modular application architecture.
+## **System Architecture & Engineering Infrastructure**
 
-- **Flutter:** Cross-platform mobile application.
-- **Supabase:** PostgreSQL database, authentication and backend services.
-- **Cloudinary:** Media storage and image delivery.
-- **Firebase Cloud Messaging:** Push notification delivery.
+\- **Client Architecture:** Cross-platform application architecture with modular components, centralized state management, efficient rendering, and separation of presentation and business logic.
 
-The interesting engineering challenges include data modelling, authentication security, marketplace transactions, media handling, real-time interactions, reputation systems and designing reliable workflows across different user roles.
+\- **Distributed Backend Infrastructure:** Decoupled service architecture, centralized data orchestration, server-side processing, and managed cloud infrastructure.
+
+\- **Data Architecture:** Structured data management, transactional consistency, optimized querying, indexing strategies, and controlled data access.
+
+\- **Caching & Performance Engineering:** Multi-layer caching, cache invalidation strategies, request deduplication, lazy loading, pagination, and optimized network utilization.
+
+\- **Real-Time Systems:** Event-driven communication, asynchronous processing, live data synchronization, and efficient connection management.
+
+\- **Security Engineering:** Defense-in-depth architecture, least-privilege access, zero-trust principles, secure session management, input validation, abuse prevention, and controlled execution of privileged operations.
+
+\- **Media & Asset Infrastructure:** Optimized asset processing, distributed content delivery, adaptive media transformations, and efficient resource distribution.
+
+\- **Asynchronous Processing:** Background task execution, event orchestration, retry mechanisms, idempotent operations, and failure isolation.
+
+\- **Reliability Engineering:** Fault-tolerant workflows, graceful degradation, controlled failure recovery, data integrity safeguards, and service resilience.
+
+\- **Observability & Operations:** Centralized diagnostics, structured logging, performance telemetry, error monitoring, and operational health tracking.
+
+\- **Scalability Engineering:** Modular service boundaries, workload optimization, resource-efficient execution, and capacity planning for growing workloads.
+
+\- **Deployment & Release Engineering:** Version-controlled environments, automated validation, controlled releases, migration management, and deployment consistency.
+
+**SIMPLE ARCHITECTURAL PRINCIPLE :**
+
+> Modularity, defense in depth, distributed processing, operational resilience, and performance-driven engineering.
+
+The interesting engineering Challenges I faced  include data modelling, authentication security, marketplace transactions, media handling, real-time interactions, reputation systems and designing reliable workflows across different user roles.
 
 **Core idea:** Discover. Trade. Connect.
 
-[Explore SIVIQ Core](https://github.com/gregory656/siviq-core)
+
 
 <p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.siviq.markteplace">
+  <a href="https://play.google.com/store/apps/details?id=com.siviq.marketplace">
     <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" height="80" alt="Get SIVIQ on Google Play" />
   </a>
 </p>
