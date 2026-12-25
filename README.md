@@ -1,316 +1,358 @@
-<!-- =============== GREGORY STEVE | PROFILE README =============== -->
+
+
+# Gregory Steve
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=260&text=GREGORY%20STEVE&fontSize=68&fontColor=FFD700&animation=twinkling&color=0:080B16,45:14213D,100:00BFA6&fontAlignY=38" width="100%" alt="Gregory Steve" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=260&text=GREGORY%20STEVE&fontSize=68&fontColor=FFD700&animation=twinkling&color=0:080B16,45:14213D,100:00BFA6&fontAlignY=38" width="100%" />
 </p>
 
-<!-- GitHub profile picture (circular) -->
 <p align="center">
-  <a href="https://github.com/gregory656">
-    <img src="https://images.weserv.nl/?url=github.com/gregory656.png&w=220&h=220&fit=cover&mask=circle" width="170" alt="Gregory Steve GitHub profile picture" />
+  <img src="https://images.weserv.nl/?url=github.com/gregory656.png&w=220&h=220&fit=cover&mask=circle" width="160" />
+</p>
+
+<h3 align="center">FOUNDER · SOFTWARE ENGINEERING · PRODUCT ARCHITECTURE · TECHNOLOGY ENTREPRENEURSHIP</h3>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2800&pause=900&color=00FFF0&center=true&vCenter=true&width=850&lines=Founder+%40+Next+Innovation+Alliance;Creator+of+SIVIQ;Creator+of+CROWDBEAT;Lead+Developer+%40+Top+Heights;Researching+Systems.+Designing+Products.+Building+Solutions" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/ROLE-FOUNDER-00BFA6?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/FOCUS-PRODUCT%20ENGINEERING-FFD700?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/BASE-KENYA-14213D?style=for-the-badge" />
+</p>
+
+<p align="center">
+  <i>Understanding complex problems. Designing intelligent systems. Building technology that solves them.</i>
+</p>
+
+---
+
+## WHO I AM
+
+I'm **Gregory Steve**, a software engineer, technology entrepreneur, product builder and founder from Kenya.
+
+I'm particularly interested in the intersection of technology, business, engineering and problem-solving.
+
+I enjoy researching how complex systems work, understanding the infrastructure behind products we use every day, and exploring how technology can be engineered to solve practical problems.
+
+My approach to building is simple:
+
+- Understand the problem before designing the solution.
+- Research existing systems and identify opportunities for improvement.
+- Design products around real user needs.
+- Understand the architecture, infrastructure and engineering decisions behind them.
+- Build, validate and continuously improve.
+
+I believe the most interesting part of technology isn't necessarily writing code. It's understanding what needs to be built, why it matters and how all the underlying systems work together.
+
+**Current roles:**
+
+- Founder — Next Innovation Alliance (NIA).
+- Creator — SIVIQ.
+- Creator — CROWDBEAT.
+- Lead Developer — Top Heights.
+
+---
+
+## WHAT I'M BUILDING
+
+### 01. NEXT INNOVATION ALLIANCE (NIA)
+
+**Founder | Technology Ventures & Product Innovation**
+
+Next Innovation Alliance is the venture-building direction behind my entrepreneurial interests.
+
+The focus is on identifying meaningful problems, researching opportunities, designing technology products and developing solutions that can create measurable value.
+
+Rather than building technology simply because it is possible, the objective is to understand where technology can make a meaningful difference.
+
+**Core interests:**
+
+- Technology product development.
+- Software innovation and systems engineering.
+- Research-driven entrepreneurship.
+- Digital platforms and infrastructure.
+- Building and scaling technology ventures.
+
+---
+
+### 02. SIVIQ
+
+**Creator | Campus Lifestyle & Commerce Ecosystem**
+
+SIVIQ is a campus-first digital ecosystem designed to bring campus life, commerce, services and communities into one connected platform.
+
+The problem is fragmentation. Students often have to navigate different platforms and informal networks to find products, services, accommodation, opportunities and people.
+
+SIVIQ aims to bring these experiences together.
+
+**What it enables:**
+
+- Campus marketplace for buying and selling.
+- Student entrepreneurship and business discovery.
+- Services and accommodation discovery.
+- GasHUB for gas ordering, exchange and delivery.
+- Messaging and social connections.
+- Campus communities and group interactions.
+- Opportunities for students and local businesses.
+
+**The engineering behind it:**
+
+SIVIQ is built around a modular application architecture.
+
+- **Flutter:** Cross-platform mobile application.
+- **Supabase:** PostgreSQL database, authentication and backend services.
+- **Cloudinary:** Media storage and image delivery.
+- **Firebase Cloud Messaging:** Push notification delivery.
+
+The interesting engineering challenges include data modelling, authentication security, marketplace transactions, media handling, real-time interactions, reputation systems and designing reliable workflows across different user roles.
+
+**Core idea:** Discover. Trade. Connect.
+
+[Explore SIVIQ Core](https://github.com/gregory656/siviq-core)
+
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.siviq.markteplace">
+    <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" height="80" alt="Get SIVIQ on Google Play" />
   </a>
 </p>
 
-<h3 align="center">SOFTWARE ENGINEERING · SYSTEMS · ENTREPRENEURSHIP</h3>
+---
+
+### 03. CROWDBEAT
+
+**Creator | Music Streaming & Discovery**
+
+CROWDBEAT is a music-streaming platform designed around music discovery, listening experiences and connecting listeners with music and artists.
+
+Music platforms are interesting engineering problems because delivering a smooth listening experience involves much more than displaying songs on a screen.
+
+**The product focuses on:**
+
+- Music discovery and exploration.
+- Search and music libraries.
+- Playlists and personal listening experiences.
+- Artists, albums and music communities.
+- A unified listening experience.
+
+**The engineering behind music platforms:**
+
+Some of the fascinating technical challenges in this space include:
+
+- Audio streaming and efficient media delivery.
+- Content discovery and recommendation systems.
+- Search indexing and metadata management.
+- Playback state and synchronization.
+- Scalable media infrastructure.
+- User libraries and playlist management.
+
+**The vision:** Make discovering and experiencing music more engaging.
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2800&pause=900&color=00FFF0&center=true&vCenter=true&width=850&lines=Lead+Developer+%40+Top+Heights;Building+SIVIQ+AFRICA;Developing+the+NIA+DIGITAL+Vision;Software+%7C+Embedded+Systems+%7C+IoT;Engineering+Ideas+Into+Real-World+Impact" alt="Animated introduction" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/ROLE-LEAD%20DEVELOPER-00BFA6?style=for-the-badge" alt="Lead Developer" />
-  <img src="https://img.shields.io/badge/FOCUS-SYSTEMS%20%26%20INNOVATION-FFD700?style=for-the-badge" alt="Systems and innovation" />
-  <img src="https://img.shields.io/badge/BASE-KENYA-14213D?style=for-the-badge" alt="Kenya" />
-</p>
-
-<p align="center">
-  <i>Not just writing code. Building systems, ventures, and possibilities.</i>
+  <a href="https://play.google.com/store/apps/details?id=com.crowdbeat">
+    <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" height="80" alt="Get CROWDBEAT on Google Play" />
+  </a>
 </p>
 
 ---
 
-## 👨🏽‍💻 WHO I AM
+### 04. TOP HEIGHTS
 
-I'm Gregory Steve — a software engineering student, developer, technology enthusiast, and aspiring technology entrepreneur from Kenya.
+**Lead Developer | Solar Services & Digital Solutions**
 
-My interests extend beyond applications and websites. I'm interested in how software, data, connected devices, telecommunications, and financial infrastructure can work together to solve real problems.
+Working on technology that connects customers with solar services.
 
-I approach technology with a builder's mindset: understand the problem, design the system, develop the solution, and explore how it can create sustainable value.
+The product direction combines service booking, customer education and communication to make solar services more accessible.
 
-- 💻 **Professional role:** Lead Developer at Top Heights
-- 🏛️ **Civic technology:** SIVIQ AFRICA
-- 🌐 **Telecommunications & financial services:** NIA DIGITAL
-- 🔌 **Technical interests:** Embedded Systems and the Internet of Things (IoT)
-- 🎓 **Education:** Software Engineering and Computer Science
-- 🇰🇪 **Mission:** Build impactful technology with African problems and opportunities in mind
+**Key areas:**
 
----
+- Solar service discovery and booking.
+- Customer engagement and notifications.
+- Educational content and updates.
+- Digital communication between customers and service providers.
 
-## 🚀 WHAT I'M BUILDING
-
-<details open>
-<summary><b>🏛️ 01 — SIVIQ AFRICA | Civic Technology & Accountability</b></summary>
-
-<br/>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/SIVIQ-AFRICA-00BFA6?style=for-the-badge&labelColor=0D1117" alt="Siviq Africa" />
-  <img src="https://img.shields.io/badge/FOCUS-CIVIC%20TECHNOLOGY-FFD700?style=for-the-badge&labelColor=0D1117" alt="Civic technology" />
-</p>
-
-**The vision:** Make public-interest information more understandable, accessible, structured, and useful for accountability.
-
-SIVIQ AFRICA represents my interest in building data-driven civic technology that helps people explore public leadership, institutional performance, and accountability through transparent information.
-
-**Areas of exploration**
-- Structured public-interest data and analytics.
-- Clear presentation of leadership and institutional information.
-- Evidence-based indicators and responsible reporting.
-- Data integrity, traceability, and correction mechanisms.
-- Technology that supports informed public participation.
-
-**The principle:** Transparency should be supported by reliable evidence, responsible data practices, and systems people can understand.
-
-<a href="https://github.com/gregory656/siviq-core">
-  <img src="https://img.shields.io/badge/EXPLORE-SIVIQ%20CORE-00BFA6?style=for-the-badge&logo=github&logoColor=white" alt="Explore Siviq Core" />
-</a>
-
-</details>
-
-<details open>
-<summary><b>📡 02 — NIA DIGITAL | Telecommunications, Connectivity & Financial Services</b></summary>
-
-<br/>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/NIA-DIGITAL-FFD700?style=for-the-badge&labelColor=0D1117" alt="Nia Digital" />
-  <img src="https://img.shields.io/badge/FOCUS-TELECOM%20%2B%20FINTECH-00BFA6?style=for-the-badge&labelColor=0D1117" alt="Telecommunications and fintech" />
-</p>
-
-**The vision:** Explore a customer-focused Kenyan telecom and financial-services business built around access, partnerships, and better service models.
-
-NIA DIGITAL is my long-term entrepreneurial direction for exploring how connectivity and financial services can be brought together through strategic partnerships and sustainable business models.
-
-**Potential areas of development**
-- Internet connectivity and mobile communication services.
-- Business and institutional connectivity solutions.
-- Digital payment experiences through appropriately licensed partners.
-- Access to financial services through authorized providers.
-- Alternative pricing and distribution models.
-- Partnership-led service delivery that can scale over time.
-
-**The strategy:** Validate real customer problems, establish partnerships, understand regulatory requirements, and expand in stages.
-
-The ambition is to build a lasting service business — not simply another software application.
-
-</details>
-
-<details open>
-<summary><b>🔌 03 — EMBEDDED SYSTEMS & IoT | Software Meets the Physical World</b></summary>
-
-<br/>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/EMBEDDED-SYSTEMS-8A2BE2?style=for-the-badge&labelColor=0D1117" alt="Embedded systems" />
-  <img src="https://img.shields.io/badge/INTERNET-OF%20THINGS-00BFA6?style=for-the-badge&labelColor=0D1117" alt="Internet of Things" />
-</p>
-
-I'm also interested in the engineering behind connected devices: systems where software interacts with sensors, electronics, networks, and the physical environment.
-
-**Areas of interest**
-- Microcontrollers and embedded programming.
-- Sensors, telemetry, and connected devices.
-- Hardware–software integration.
-- IoT communication and monitoring systems.
-- Automation, edge computing, and efficient system design.
-
-**The vision:** Connect intelligent software with the real world to create useful, dependable systems.
-
-</details>
+The broader engineering challenge is connecting service delivery, customer workflows and backend infrastructure into one dependable experience.
 
 ---
 
-## 🎓 EDUCATION & PROFESSIONAL JOURNEY
+## ENGINEERING INTERESTS
+
+I'm particularly interested in understanding the engineering behind large-scale digital systems.
+
+### Backend & Distributed Systems
+
+- REST APIs and backend architecture.
+- Database design and query optimization.
+- Authentication and authorization.
+- Distributed databases and caching.
+- Event-driven architecture.
+- Scalability and system reliability.
+
+### Real-Time Communication
+
+- WebSockets and real-time messaging.
+- WebRTC and live communication.
+- LiveKit and media infrastructure.
+- Event synchronization.
+- Real-time notification systems.
+
+### Data & Infrastructure
+
+- PostgreSQL and relational database architecture.
+- Data integrity and transaction processing.
+- Cloud infrastructure and deployment.
+- API security and rate limiting.
+- Storage systems and content delivery networks.
+
+### Embedded Systems & IoT
+
+- Microcontrollers and sensors.
+- Hardware-software integration.
+- Telemetry and monitoring.
+- Connected devices and automation.
+- Edge computing.
+
+---
+
+## MY TECHNOLOGY TOOLKIT
+
+<p align="center"><b>PROGRAMMING LANGUAGES</b></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/ENGINEERING-SOFTWARE-00BFA6?style=for-the-badge" alt="Software engineering" />
-  <img src="https://img.shields.io/badge/COMPUTING-COMPUTER%20SCIENCE-4169E1?style=for-the-badge" alt="Computer science" />
-  <img src="https://img.shields.io/badge/TECH-EMBEDDED%20%26%20IoT-8A2BE2?style=for-the-badge" alt="Embedded systems and IoT" />
+  <img src="https://skillicons.dev/icons?i=ts,js,python,dart,java,cpp&theme=dark" />
 </p>
+
+<p align="center"><b>APPLICATION & WEB DEVELOPMENT</b></p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=flutter,react,nextjs,nodejs,express,django&theme=dark" />
+</p>
+
+<p align="center"><b>DATABASES & BACKEND INFRASTRUCTURE</b></p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase,firebase,sqlite&theme=dark" />
+</p>
+
+<p align="center"><b>TOOLS & DEVELOPMENT ENVIRONMENT</b></p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,figma,vscode&theme=dark" />
+</p>
+
+<p align="center">
+  <i>Technology choices should be driven by the problem, not the popularity of the framework.</i>
+</p>
+
+---
+
+## EDUCATION & PROFESSIONAL DEVELOPMENT
 
 | Area | Institution / Organization |
 |---|---|
 | Software Engineering | Kirinyaga University, Kenya |
 | Computer Science | University of the People, USA |
-| Postgraduate / specialization interest | MSc — Embedded Systems & IoT |
-| Professional leadership | Lead Developer — Top Heights |
+| Professional Leadership | Lead Developer — Top Heights |
+| Future Specialization Interest | Embedded Systems & IoT |
 
-I bring together software engineering, computer science, connected systems, and a growing interest in building technology ventures.
-
-*Education and programme descriptions should reflect current enrolment, completed qualifications, and official programme titles accurately.*
+My academic and professional interests span software engineering, computer science, product architecture and connected systems.
 
 ---
 
-## 🧠 MY ENGINEERING TOOLKIT
+## HOW I APPROACH ENGINEERING
 
-<p align="center"><b>LANGUAGES</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,python,dart,java,cpp&theme=dark" alt="Programming languages" />
-</p>
-
-<p align="center"><b>WEB, APPLICATIONS & BACKEND</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,django,flutter&theme=dark" alt="Development frameworks" />
-</p>
-
-<p align="center"><b>DATABASES & SERVICES</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,firebase,sqlite&theme=dark" alt="Database technologies" />
-</p>
-
-<p align="center"><b>TOOLS & INFRASTRUCTURE</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,figma,vscode&theme=dark" alt="Engineering tools" />
-</p>
-
-<p align="center">
-  <i>Tools are means to an end. The problem determines the technology.</i>
-</p>
+| Principle | What it means |
+|---|---|
+| Problem First | Understand the actual problem before choosing technologies. |
+| Research Deeply | Study existing systems, engineering approaches and opportunities. |
+| Architecture Matters | Design systems that are maintainable, secure and scalable. |
+| Trust by Design | Prioritize security, privacy and data integrity. |
+| Evidence Over Hype | Validate ideas instead of confusing assumptions with results. |
+| Build for Impact | Create products that solve meaningful problems. |
 
 ---
 
-## 📈 MY GITHUB IN MOTION
+## GITHUB ACTIVITY
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=gregory656&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" width="48%" alt="GitHub statistics" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=gregory656&theme=tokyonight&hide_border=true" width="48%" alt="GitHub contribution streak" />
+  <img src="https://github-readme-stats.vercel.app/api?username=gregory656&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=gregory656&theme=tokyonight&hide_border=true" width="48%" />
 </p>
 
-### 💜 Favourite Programming Languages
+### Languages
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gregory656&layout=compact&custom_title=Favourite%20Programming%20Languages&theme=tokyonight&hide_border=true&langs_count=8" width="60%" alt="Favourite Programming Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gregory656&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="60%" />
 </p>
 
-### 🏆 GitHub Achievements
+### Achievements
 
 <p align="center">
-  <a href="https://github.com/gregory656?tab=achievements">
-    <img src="https://github-profile-trophy.vercel.app/?username=gregory656&theme=onedark&no-frame=true&no-bg=true&margin-w=12&margin-h=12&column=7&row=1" alt="GitHub trophies and achievements" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/gregory656?tab=achievements">
-    <img src="https://img.shields.io/badge/VIEW-ALL%20GITHUB%20ACHIEVEMENTS-FFD700?style=for-the-badge&logo=github&logoColor=black" alt="View all GitHub achievements" />
-  </a>
+  <img src="https://github-profile-trophy.vercel.app/?username=gregory656&theme=onedark&no-frame=true&no-bg=true&margin-w=12&column=7&row=1" />
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/3e490630-c70c-463f-a31c-8b5def01d404" width="110" alt="Pull Shark" />
-  <img src="https://github.com/user-attachments/assets/fdb8cf1e-346c-4765-b273-d29502910e39" width="110" alt="Quickdraw" />
-  <img src="https://github.com/user-attachments/assets/d897aa6a-6422-4761-ac77-42ad918cd419" width="110" alt="YOLO" />
+  <img src="https://github.com/user-attachments/assets/3e490630-c70c-463f-a31c-8b5def01d404" width="100" />
+  <img src="https://github.com/user-attachments/assets/fdb8cf1e-346c-4765-b273-d29502910e39" width="100" />
+  <img src="https://github.com/user-attachments/assets/d897aa6a-6422-4761-ac77-42ad918cd419" width="100" />
 </p>
 
-### 🐍 Contribution Journey
+### Contribution Journey
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/gregory656/gregory656/output/github-contribution-grid-snake.svg" width="100%" alt="Animated GitHub contribution graph" />
-</p>
-
-<p align="center">
-  <i>Every contribution is a step toward building something meaningful.</i>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=gregory656&style=for-the-badge&color=00BFA6&label=PROFILE+VISITS" alt="Profile visit counter" />
+  <img src="https://raw.githubusercontent.com/gregory656/gregory656/output/github-contribution-grid-snake.svg" width="100%" />
 </p>
 
 ---
 
-## ⚙️ HOW I THINK ABOUT BUILDING
+## THE BIGGER PICTURE
 
-<table>
-<tr>
-<td width="50%" valign="top">
+My long-term ambition is to build technology ventures that solve real problems and create lasting value.
 
-### 🎯 Problem First
+I'm fascinated by the engineering behind platforms, financial infrastructure, communication networks, databases, intelligent applications and connected devices.
 
-Understand the people, context, and constraints before choosing a technical solution.
+I enjoy studying how systems work, why certain engineering decisions are made, how products scale and where existing solutions can be improved.
 
-</td>
-<td width="50%" valign="top">
+I don't want to build products just to add another application to the internet.
 
-### 🔐 Trust by Design
-
-Treat privacy, security, responsible data use, and reliability as engineering priorities.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📊 Evidence Over Hype
-
-Validate assumptions, test ideas, and distinguish demonstrated results from future ambitions.
-
-</td>
-<td width="50%" valign="top">
-
-### 🌍 Build for Impact
-
-Think about accessibility, long-term sustainability, partnerships, and real-world usefulness.
-
-</td>
-</tr>
-</table>
-
----
-
-## 🌍 THE LONG-TERM VISION
-
-I want to grow at the intersection of **software engineering, connected systems, civic technology, telecommunications, and financial services**.
-
-The approach is to build technical depth, understand customers and institutions, develop trustworthy products, establish strategic partnerships, and turn validated opportunities into sustainable ventures.
-
-From digital accountability through SIVIQ AFRICA, to connectivity and financial-service ambitions through NIA DIGITAL, I want my work to contribute to a future where technology serves people and institutions more effectively.
+I want to build things that have a reason to exist.
 
 <p align="center">
-  <b>THINK BIG. BUILD RESPONSIBLY. SCALE WITH PURPOSE.</b>
+  <b>THINK DEEPLY. ENGINEER INTELLIGENTLY. BUILD WITH PURPOSE.</b>
 </p>
 
 ---
 
-## 🤝 CONNECT & COLLABORATE
+## CONNECT & COLLABORATE
 
 <p align="center">
   <a href="https://github.com/gregory656">
-    <img src="https://img.shields.io/badge/GitHub-My%20Projects-181717?style=for-the-badge&logo=github" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-My%20Projects-181717?style=for-the-badge&logo=github" />
   </a>
   <a href="https://gregory-steve.web.app">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-00BFA6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-00BFA6?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
   <a href="mailto:gregorysteve656@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Let's%20Connect-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <a href="https://facebook.com/gregorysteveotieno">
-    <img src="https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+    <img src="https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook" />
   </a>
   <a href="https://instagram.com/reddevcode">
-    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram" />
   </a>
 </p>
 
 <p align="center">
-  <i>Open to meaningful collaborations, engineering challenges, and ideas with real-world impact.</i>
+  <i>Open to meaningful collaborations, product development, research and challenging engineering problems.</i>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=150&color=0:00BFA6,55:14213D,100:080B16" width="100%" alt="Profile footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=150&color=0:00BFA6,55:14213D,100:080B16" width="100%" />
 </p>
 
 <p align="center">
-  <b>GREGORY STEVE · ENGINEERING SYSTEMS FOR A BETTER FUTURE</b>
+  <b>GREGORY STEVE · FOUNDER · NEXT INNOVATION ALLIANCE</b>
 </p>
 
-<!-- ==================== END PROFILE README ==================== -->
