@@ -28,15 +28,15 @@
 
 ---
 
-## WHO I AM
+## A bit More about me
 
-I'm **Gregory Steve**, a software engineer, technology entrepreneur, product builder and founder from Kenya.
+I'm **Gregory Steve**, a software engineer, researcher, product builder and founder from Kenya.
 
-I'm particularly interested in the intersection of technology, business, engineering and problem-solving.
+I'm researching on the intersection of technology, business, engineering and problem-solving.
 
-I enjoy researching how complex systems work, understanding the infrastructure behind products we use every day, and exploring how technology can be engineered to solve practical problems.
+This include : How complex systems work, the infrastructure behind products we use every day, technology that can be engineered to solve practical problems.
 
-My approach to building is simple:
+My 5 principles of building:
 
 - Understand the problem before designing the solution.
 - Research existing systems and identify opportunities for improvement.
@@ -44,7 +44,7 @@ My approach to building is simple:
 - Understand the architecture, infrastructure and engineering decisions behind them.
 - Build, validate and continuously improve.
 
-I believe the most interesting part of technology isn't necessarily writing code. It's understanding what needs to be built, why it matters and how all the underlying systems work together.
+The most interesting part of technology isn't necessarily writing code. Buh understanding what needs to be built, why it matters and how all the underlying systems work together.
 
 **Current roles:**
 
@@ -55,7 +55,7 @@ I believe the most interesting part of technology isn't necessarily writing code
 
 ---
 
-## WHAT I'M BUILDING
+## A bit more about what I am /Have built
 
 ### 01. NEXT INNOVATION ALLIANCE (NIA)
 
@@ -319,6 +319,7 @@ My academic and professional interests span software engineering, computer scien
   <img src="https://github.com/user-attachments/assets/3e490630-c70c-463f-a31c-8b5def01d404" width="100" />
   <img src="https://github.com/user-attachments/assets/fdb8cf1e-346c-4765-b273-d29502910e39" width="100" />
   <img src="https://github.com/user-attachments/assets/d897aa6a-6422-4761-ac77-42ad918cd419" width="100" />
+  <img src="https://github.com/user-attachments/assets/e66cc401-289d-4fa7-8080-5c57a2794fe1" width="100" />
 </p>
 
 ### Contribution Journey
@@ -329,7 +330,7 @@ My academic and professional interests span software engineering, computer scien
 
 ---
 
-## THE BIGGER PICTURE
+## Long term ambition
 
 My long-term ambition is to build technology ventures that solve real problems and create lasting value.
 
@@ -353,7 +354,7 @@ I want to build things that have a reason to exist.
   <a href="https://github.com/gregory656">
     <img src="https://img.shields.io/badge/GitHub-My%20Projects-181717?style=for-the-badge&logo=github" />
   </a>
-  <a href="https://gregory-steve.web.app">
+  <a href="https://gregory-nu.vercel.app">
     <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-00BFA6?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
   <a href="mailto:gregorysteve656@gmail.com">
@@ -362,7 +363,7 @@ I want to build things that have a reason to exist.
   <a href="https://facebook.com/gregorysteveotieno">
     <img src="https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook" />
   </a>
-  <a href="https://instagram.com/reddevcode">
+  <a href="https://instagram.com/gregory._steve">
     <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram" />
   </a>
 </p>
